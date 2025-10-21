@@ -71,6 +71,53 @@
             color: #004b99;
             text-align: left;
         }
+        /* Responsive enhancements */
+        img, table {
+            max-width: 100%;
+        }
+        img {
+            height: auto;
+        }
+        .toc {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 12px;
+        }
+        .toc a {
+            margin-right: 0;
+        }
+        th, td {
+            word-break: break-word;
+        }
+        @media (max-width: 600px) {
+            body {
+                margin: 12px;
+                font-size: 16px;
+            }
+            .container {
+                padding: 16px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+            h2 {
+                font-size: 1.25rem;
+            }
+            h3 {
+                font-size: 1.05rem;
+            }
+            .toc {
+                padding: 10px 12px;
+            }
+            table {
+                display: block;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+            th, td {
+                padding: 8px;
+            }
+        }
     </style>
 </head>
 <body>
